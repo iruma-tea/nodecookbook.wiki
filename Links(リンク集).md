@@ -6,3 +6,4 @@
 > リファレンス
 * [http.createServer](https://nodejs.org/docs/latest-v20.x/api/http.html#httpcreateserveroptions-requestlistener)
 * [path.basename](https://nodejs.org/docs/latest-v20.x/api/path.html#pathbasenamepath-suffix)
+* [http.IncomingMessage](https://nodejs.org/docs/latest-v20.x/api/http.html#class-httpincomingmessage)
