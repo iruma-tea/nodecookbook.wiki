@@ -1,3 +1,8 @@
 ## Links
 > リンク集
 * [Nodejs api ver20.x](https://nodejs.org/docs/latest-v20.x/api/)
+
+## Reference
+> リファレンス
+* [http.createServer](https://nodejs.org/docs/latest-v20.x/api/http.html#httpcreateserveroptions-requestlistener)
+* [path.basename](https://nodejs.org/docs/latest-v20.x/api/path.html#pathbasenamepath-suffix)
