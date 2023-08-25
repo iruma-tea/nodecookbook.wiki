@@ -8,3 +8,5 @@
 * [path.basename](https://nodejs.org/docs/latest-v20.x/api/path.html#pathbasenamepath-suffix)
 * [http.IncomingMessage](https://nodejs.org/docs/latest-v20.x/api/http.html#class-httpincomingmessage)
 * [http.ServerResponse](https://nodejs.org/docs/latest-v20.x/api/http.html#class-httpserverresponse)
+* [URL](https://nodejs.org/docs/latest-v20.x/api/url.html)
+* [File system](https://nodejs.org/docs/latest-v20.x/api/fs.html)
